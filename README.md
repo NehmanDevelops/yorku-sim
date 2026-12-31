@@ -2,7 +2,7 @@
 
 A 3D, multiplayer simulation of York University's Keele campus that runs in your browser. Nothing to install, on a computer or a phone.
 
-**1,500+ players in its first 3 days.**
+**1,500+ players in its first 3 days and growing.**
 
 **[Play it at yorkusim.ca](https://yorkusim.ca)**
 
