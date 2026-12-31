@@ -44,13 +44,6 @@ The same game on a phone, with touch controls:
 | Sound | Every sound is generated in code, so there are no audio files to download |
 | Hosting | One Docker container on Railway |
 
-### Problems I had to solve
-
-- **Paid items can't be faked.** The server keeps the list of what each player owns and checks every outfit, move and purchase against it. A changed browser can't unlock anything for others to see.
-- **Updates don't kick people out.** Players get a five second countdown, then come back where they were standing.
-- **The camera indoors.** It used to jump whenever a wall crossed behind the player. It now looks to both sides while turning and moves in smoothly. In a test at 221 indoor spots, the number with a sudden jump went from 118 to 0.
-- **Accuracy.** York doesn't publish plans for most of its buildings, so rooms were worked out from public floor plans, photos and map data. Where something is a guess, the project notes say so.
-
 More than 70 automated tests cover payments, saves, multiplayer, the mini-games and the map.
 
 ## Rights
